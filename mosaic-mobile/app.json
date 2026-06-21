@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Mosaic Wall",
+    "slug": "mosaic-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0b0b0f"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "We need your camera so you can take a photo for the mosaic wall.",
+        "NSPhotoLibraryUsageDescription": "We need access to your photos so you can choose one for the mosaic wall."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0b0b0f"
+      },
+      "package": "com.mosaicwall.mobile",
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Mosaic Wall to access your photos so you can choose one for the wall.",
+          "cameraPermission": "Allow Mosaic Wall to access your camera so you can take a photo for the wall."
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "http://192.168.1.10:5000",
+      "eventId": "wedding-2026"
+    }
+  }
+}
